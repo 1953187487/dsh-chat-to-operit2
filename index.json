@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Chat Converter Index",
+    "zh": "聊天转换插件索引"
+  },
+  "description": {
+    "en": "Two-way chat converter between dsh-go and Operit2",
+    "zh": "DSH ⇄ Operit2 双向聊天转换插件"
+  },
+  "metadata": {
+    "categories": {
+      "tool": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      }
+    },
+    "labels": {
+      "dsh-go": {
+        "title": {
+          "en": "DSH Go",
+          "zh": "DSH Go 原生"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "local-chat-to-operit2",
+      "title": {
+        "en": "Chat Converter",
+        "zh": "聊天转换"
+      },
+      "description": {
+        "en": "Convert chats between dsh-go and Operit2 with Chinese preview and terminal animation",
+        "zh": "DSH ⇄ Operit2 双向聊天转换，含中文预览与转换动画"
+      },
+      "author": "gfxvb",
+      "homepage": "https://github.com/1953187487/dsh-chat-to-operit2",
+      "repository": {
+        "url": "https://github.com/1953187487/dsh-chat-to-operit2"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [
+          "聊天转换",
+          "operit2",
+          "chat",
+          "dsh-go",
+          "迁移",
+          "双向转换"
+        ],
+        "labels": [
+          "dsh-go"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1796385254,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
