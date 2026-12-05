@@ -34,8 +34,8 @@
         "zh": "聊天转换"
       },
       "description": {
-        "en": "Two-way chat converter DSH ⇄ Operit2, fixed round-trip ID bug, Chinese preview & animation",
-        "zh": "DSH ⇄ Operit2 双向聊天转换，修复往返 ID 累积 bug，含中文预览与执行动画"
+        "en": "Two-way chat converter DSH ⇄ Operit2, fixed selection bug, Home/About tabs, polished UI & import format fix",
+        "zh": "DSH ⇄ Operit2 双向聊天转换，修复选不了 bug、新增首页/关于导航栏、优化 UI、修复导入格式"
       },
       "author": "鹙鸟",
       "homepage": "https://github.com/1953187487/dsh-chat-to-operit2",
@@ -61,6 +61,17 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.2-1",
+          "publishTimestamp": 1796452195,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+          }
+        },
         {
           "version": "1.0.2",
           "publishTimestamp": 1796438485,
