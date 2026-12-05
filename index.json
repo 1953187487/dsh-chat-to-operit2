@@ -34,10 +34,10 @@
         "zh": "聊天转换"
       },
       "description": {
-        "en": "Convert chats between dsh-go and Operit2 with Chinese preview and terminal animation",
-        "zh": "DSH ⇄ Operit2 双向聊天转换，含中文预览与转换动画"
+        "en": "Two-way chat converter DSH ⇄ Operit2, fixed round-trip ID bug, Chinese preview & animation",
+        "zh": "DSH ⇄ Operit2 双向聊天转换，修复往返 ID 累积 bug，含中文预览与执行动画"
       },
-      "author": "gfxvb",
+      "author": "鹙鸟",
       "homepage": "https://github.com/1953187487/dsh-chat-to-operit2",
       "repository": {
         "url": "https://github.com/1953187487/dsh-chat-to-operit2"
@@ -46,7 +46,11 @@
         "category": "tool",
         "keywords": [
           "聊天转换",
+          "聊天转换插件",
+          "聊天记录迁移",
           "operit2",
+          "operit 转换",
+          "chat converter",
           "chat",
           "dsh-go",
           "迁移",
@@ -57,6 +61,17 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1796438485,
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+          }
+        },
         {
           "version": "1.0.1",
           "publishTimestamp": 1796385254,
