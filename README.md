@@ -1,7 +1,16 @@
 # DSH ⇄ Operit2 双向聊天转换 / Two-way Chat Converter
 
+作者：**鹙鸟** · 版本：v1.0.2
+
 在 dsh-go 与 Operit2 之间双向转换聊天记录。
 Convert chat history both ways between dsh-go and Operit2.
+
+## v1.0.2 修复
+
+- **修复往返转换 bug**：旧版每转一圈就给会话 ID 套一层 `session-dsh-<批次>-` 前缀，越套越长导致失败、步骤越来越多。现改为**稳定哈希 ID**（同一会话永远同一 ID），往返任意次数都不会累积。
+- **重复导入不堆积**：稳定 ID 让同一归档反复导入只覆盖同一会话，不再新建重复会话。
+- **全新 UI 布局**：标题区、方向切换、数据概览指标卡、会话列表、中文预览、执行步骤动画、终端日志，分区更清晰。
+- 作者署名更新为「鹙鸟」。
 
 ## 功能 / Features
 
@@ -10,11 +19,12 @@ Convert chat history both ways between dsh-go and Operit2.
 - 提取用户消息与 AI 回复（自动过滤系统提示词）
 - 面板勾选会话、预览中文对话
 - 输出标准 `operit_chat_archive` v5 归档
-- 每次导出生成唯一聊天 ID，避开 Operit2 删除墓碑冲突
+- 稳定聊天 ID（同一会话恒定），避开 Operit2 删除墓碑冲突
 
 ### Operit2 → DSH
 - 读取下载目录里的 Operit2 归档 JSON
 - 转换成 DSH 的 `session.v4.jsonl.zstd` 会话文件
+- 稳定会话 ID（前缀 `imp-`），重复导入覆盖而非堆积
 - 重启引擎后即可在对话列表看到导入的会话
 
 - 一键转换，带 4 步终端执行动画
@@ -45,4 +55,4 @@ dsh-go「设置 → 插件 → 插件市场」按包名安装；或 `dsh plugin 
 
 ## 许可 / License
 
-MIT
+MIT · 作者：鹙鸟
